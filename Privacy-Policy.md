@@ -1,6 +1,6 @@
 ChessBot is a Slack bot that operates for fun. As such, we use as little as possible identifying information in order to make the bot work.
 
-1. Information We Collect
+## 1. Information We Collect
 
 We collect the following informtion from Slack in order to operate the game:
 
@@ -12,18 +12,18 @@ We collect the following informtion from Slack in order to operate the game:
 
 We take extra care not to collect _ANY_ personally identifiable information.
 
-2. Security
+## 2. Security
 
 We store this information in a database that is not accessible from the internet.
 
-3. Third party access
+## 3. Third party access
 
 We share User IDs and chess moves made in games with Lichess.org in order to import it for your analysis. This is not done automatically, it requires a player to click the "Analyze Game" link at the end of the game.
 
-4. Cookies
+## 4. Cookies
 
 We do not use cookies.
 
-5. Portability
+## 5. Portability
 
 If requested, we will attempt to get all information pertaining to your user ID.
