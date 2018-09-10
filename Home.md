@@ -1,1 +1,1 @@
-Welcome to the chessbot wiki!
+* [Support](Support)
