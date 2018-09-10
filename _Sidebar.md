@@ -1,2 +1,2 @@
 * [Support](Support)
-* [Privacy Policy](Privacy Policy)
+* [Privacy Policy](Privacy-Policy)
