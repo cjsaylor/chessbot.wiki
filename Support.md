@@ -1,3 +1,9 @@
-If you have a Github account, please [enter an issue](https://github.com/cjsaylor/chessbot/issues) for the problem you are encountering.
+For general helpful information about how to use ChessBot, visit our main page for [interacting with ChessBot](https://www.chris-saylor.com/chessbot)
 
-Otherwise, feel free to [send an email](mailto:cjsaylor+chessbot@gmail.com), and I will attempt to resolve the issue as quickly as possible.
+## Reporting an issue
+
+You may report issues that you encounter directly to [cjsaylor+chessbot@gmail.com](mailto:cjsaylor+chessbot@gmail.com) or if you have a Github account, [submit an issue](https://github.com/cjsaylor/chessbot/issues).
+
+## Reporting a security issue
+
+Please send security reports directly to [cjsaylor+chessbot@gmail.com](mailto:cjsaylor+chessbot@gmail.com), do not disclose the security issue in a public Github issue. Once the security issue has been addressed, a note will be published about the vulnerability and its resolution.
