@@ -10,7 +10,9 @@ We collect the following informtion from Slack in order to operate the game:
 * Channel IDs for game communication, ex: `CXXXXXX`
 * Chess moves made (stored in `PGN` format)
 
-We take extra care not to collect _ANY_ personally identifiable information.
+### Logging
+
+Our web server will log information about your request (such as your browser user-agent and IP address). This is necessary for service health monitoring as well as to prevent abuse of the service.
 
 ## 2. Security
 
