@@ -2,7 +2,7 @@ For general helpful information about how to use ChessBot, visit our main page f
 
 ## Reporting an issue
 
-You may report issues that you encounter directly to [cjsaylor+chessbot@gmail.com](mailto:cjsaylor+chessbot@gmail.com) or if you have a Github account, [submit an issue](https://github.com/cjsaylor/chessbot/issues).
+You may report issues that you encounter directly to [cjsaylor+chessbot@gmail.com](mailto:cjsaylor+chessbot@gmail.com) or if you have a Github account, [submit an issue](https://github.com/cjsaylor/chessbot/issues/new).
 
 ## Reporting a security issue
 
